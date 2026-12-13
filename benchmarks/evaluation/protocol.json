@@ -3,7 +3,7 @@
   "measurement_policy": "derive_from_evidence_linked_observations",
   "project": "copilot",
   "scope": {
-    "business_tools": 46,
+    "business_tools": 21,
     "task_cases": 110,
     "stop_cases": 41
   },
